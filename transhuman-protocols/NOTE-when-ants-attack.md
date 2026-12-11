@@ -191,6 +191,14 @@ correction, and settles four times dirtier.
 
 ### And the thing the gate suite said that none of this predicted
 
+> **Superseded in part, 2026-12-11.** The paragraph below states the first draft of the attack
+> report. `sim/buckets/ATTACK-REPORT.md` §3a–3b withdrew it: the defence matrix held
+> `sovereignty = 0`, where nothing is read on its content and the gate has nothing to act on, so
+> the identical columns were a fact about the harness. Discernment is conditional on sovereignty
+> (zero at `sovereignty = 0`, largest in the interior under tampering) and stays near zero against
+> fabrication at every setting, which is the part that survives. A quick re-run today reproduced
+> the direction: no gain at `sovereignty = 0`, a positive gain at 0.5.
+
 Discernment — `disc_h`, `disc_a`, `rho`, the whole review apparatus — is worth **exactly nothing**
 against all three attack classes. The defence matrix puts the discernment column identical to the
 no-defence column in every row, to four decimals. A gate on the entrance does not defend a store
